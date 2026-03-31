@@ -1,0 +1,168 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Helvetica Neue';
+  border-radius: 20px;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+    background-color:black ;
+    display: grid;
+    grid-gap: 20px;
+    padding: 20px 30px;
+    border-radius: 30px;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 200px 0.5fr 0.5fr;
+    grid-template-areas:"top1 top2 top2 top3" 
+                        "centre1 centre2 centre3 centre3"
+                        "bottom1 bottom2 bottom3 bottom4"
+                        "bottom1 bottom5 bottom3 bottom4";
+}
+#top1{
+    background-color: rgb(158, 55, 82);
+    grid-area:top1;
+    background-image:url(  ./Screenshot_2026-03-26-21-19-05-00_1c337646f29875672b5a61192b9010f9.jpg);
+    object-fit: cover;
+    background-position: center;
+    background-size: cover;
+    justify-content: top;
+     align-items: top;
+ 
+    
+
+}
+#top2{
+    background-color: rgba(93, 68, 109, 0.689);
+    grid-area:top2;
+    background-image:url( ./WhatsApp\ Image\ 2026-03-29\ at\ 4.19.19\ PM.jpeg);
+    object-fit: cover;
+    background-position: center;
+    background-size: cover;
+    justify-content: top;
+     align-items: top;
+     display: flex;
+
+}
+
+#top3{
+    background-color: rgb(74, 49, 133);
+    grid-area:top3;
+    background-image:url(  ./WhatsApp\ Image\ 2026-03-26\ at\ 9.19.38\ PM.jpeg);
+    object-fit: cover;
+    background-position: center;
+    background-size: cover;
+    justify-content: top;
+     align-items: top;
+     display: flex;
+}
+#centre1{
+    background-color: bisque;
+     grid-area:centre1;
+     background-image:url( ./WhatsApp\ Image\ 2026-03-29\ at\ 7.32.50\ PM.jpeg);
+    background-position: center;
+    background-size: cover;
+    justify-content: top;
+     align-items: top;
+     display: flex;
+}
+#centre2{
+    background-color: rgb(194, 183, 169);
+     grid-area:centre2;
+     background-image:url( ./WhatsApp\ Image\ 2026-03-29\ at\ 4.19.19\ PM.jpeg);
+    object-fit: cover;
+    background-position: center;
+    background-size: cover;
+    justify-content: top;
+     align-items: top;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 10px 20px 10px 5px rgba(0,0,0,0.2);
+}
+#centre3{
+    background-color: rgb(53, 91, 84);
+     grid-area:centre3;
+     background-image:url(  ./WhatsApp\ Image\ 2026-03-29\ at\ 4.19.40\ PM.jpeg);
+    object-fit: cover;
+    background-position: center;
+    background-size: cover;
+    justify-content: top;
+     align-items: top;
+     display: flex;
+}
+#bottom1{
+    background: #000;
+    grid-area:bottom1;
+    background-image:url( ./WhatsApp\ Image\ 2026-03-29\ at\ 4.28.49\ PM.jpeg);
+    object-fit: cover;
+    background-position: center;
+    background-size: cover;
+    justify-content: top;
+     align-items: top;
+     display: flex;
+}
+
+ 
+ #bottom2{
+    background: #977979;
+    grid-area:bottom2;
+    background-image:url(./WhatsApp\ Image\ 2026-03-29\ at\ 4.19.40\ PM.jpeg);
+    object-fit: cover;
+    background-position: center;
+    background-size: cover;
+    justify-content: top;
+     align-items: top;
+     display: flex;
+
+
+ }
+ #bottom3{
+    grid-area:bottom3;
+    background: #db2222;
+    background-image:url( ./WhatsApp\ Image\ 2026-03-29\ at\ 4.27.42\ PM.jpeg);
+    object-fit: cover;
+    background-position: center;
+    background-size: cover;
+
+     align-items: top;
+     display: flex;
+
+ }
+ #bottom4{
+    background: #4484cc71;
+    grid-area:bottom4;
+    background-image:url(  ./WhatsApp\ Image\ 2026-03-29\ at\ 4.26.48\ PM.jpeg);
+    object-fit: cover;
+    background-position: center;
+    background-size: cover;
+    justify-content: top;
+     align-items:center;
+   justify-content: top;
+     display: flex;
+
+
+ }
+ #bottom5{
+    background: #8396ab71;
+    grid-area:bottom5;
+    background-image:url(./WhatsApp\ Image\ 2026-03-29\ at\ 4.19.40\ PM.jpeg);
+    object-fit: cover;
+    background-position: center;
+    background-size: cover;
+    justify-content: top;
+     align-items: top;
+     display: flex;
+
+    
+ }
+ 
